@@ -1,0 +1,348 @@
+/* ===========================
+   CV PDF Version — Clean Print Layout
+   =========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --ff: 'Inter', system-ui, -apple-system, sans-serif;
+    --color-primary: #0f172a;
+    --color-secondary: #334155;
+    --color-muted: #64748b;
+    --color-accent: #0d9488;
+    --color-border: #e2e8f0;
+    --color-bg-light: #f8fafc;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--ff);
+    color: var(--color-primary);
+    line-height: 1.55;
+    background: white;
+    -webkit-font-smoothing: antialiased;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+a {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+/* ---------- Header ---------- */
+.cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 1.25rem;
+    border-bottom: 3px solid var(--color-accent);
+    margin-bottom: 1.5rem;
+}
+
+.cv-header-left h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    letter-spacing: -0.02em;
+    margin-bottom: 0.2rem;
+}
+
+.cv-header-left .title {
+    font-size: 1rem;
+    color: var(--color-accent);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.cv-header-left .summary {
+    font-size: 0.85rem;
+    color: var(--color-secondary);
+    max-width: 460px;
+    line-height: 1.5;
+}
+
+.cv-header-right {
+    text-align: right;
+    font-size: 0.82rem;
+    color: var(--color-secondary);
+    line-height: 1.8;
+    min-width: 200px;
+}
+
+.cv-header-right .contact-line {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.4rem;
+}
+
+.cv-header-right .contact-icon {
+    font-size: 0.85rem;
+    width: 16px;
+    text-align: center;
+}
+
+/* ---------- Section ---------- */
+.cv-section {
+    margin-bottom: 1.25rem;
+}
+
+.cv-section-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-accent);
+    padding-bottom: 0.3rem;
+    border-bottom: 1.5px solid var(--color-border);
+    margin-bottom: 0.75rem;
+}
+
+/* ---------- Experience Item ---------- */
+.cv-exp-item {
+    margin-bottom: 1rem;
+}
+
+.cv-exp-item:last-child {
+    margin-bottom: 0;
+}
+
+.cv-exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.15rem;
+}
+
+.cv-exp-role {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.cv-exp-date {
+    font-size: 0.78rem;
+    color: var(--color-muted);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.cv-exp-company {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+    font-style: italic;
+    margin-bottom: 0.35rem;
+}
+
+.cv-exp-list {
+    list-style: none;
+    padding: 0;
+}
+
+.cv-exp-list li {
+    font-size: 0.82rem;
+    color: var(--color-secondary);
+    padding-left: 1rem;
+    position: relative;
+    margin-bottom: 0.2rem;
+    line-height: 1.45;
+}
+
+.cv-exp-list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--color-accent);
+    font-weight: 700;
+}
+
+/* ---------- Skills ---------- */
+.cv-skills-row {
+    margin-bottom: 0.5rem;
+}
+
+.cv-skills-row:last-child {
+    margin-bottom: 0;
+}
+
+.cv-skills-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    display: inline;
+}
+
+.cv-skills-value {
+    font-size: 0.82rem;
+    color: var(--color-secondary);
+    display: inline;
+}
+
+/* ---------- Education ---------- */
+.cv-edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.cv-edu-degree {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.cv-edu-year {
+    font-size: 0.78rem;
+    color: var(--color-muted);
+    font-weight: 500;
+}
+
+.cv-edu-school {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+    font-style: italic;
+}
+
+.cv-edu-detail {
+    font-size: 0.82rem;
+    color: var(--color-secondary);
+    margin-top: 0.1rem;
+}
+
+/* ---------- Certifications ---------- */
+.cv-cert-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.35rem 2rem;
+}
+
+.cv-cert-item {
+    font-size: 0.82rem;
+    color: var(--color-secondary);
+    display: flex;
+    justify-content: space-between;
+}
+
+.cv-cert-name {
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+.cv-cert-org {
+    color: var(--color-muted);
+    font-size: 0.78rem;
+}
+
+/* ---------- Back Button / Download ---------- */
+.cv-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.cv-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.6rem 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-bg-light);
+    color: var(--color-secondary);
+    font-family: var(--ff);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.cv-btn:hover {
+    background: var(--color-accent);
+    color: white;
+    border-color: var(--color-accent);
+}
+
+.cv-btn-primary {
+    background: var(--color-accent);
+    color: white;
+    border-color: var(--color-accent);
+}
+
+.cv-btn-primary:hover {
+    background: #0b7e74;
+    border-color: #0b7e74;
+}
+
+/* ---------- Print Styles ---------- */
+@media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    @page {
+        size: A4;
+        margin: 1.5cm 1.8cm;
+    }
+
+    body {
+        padding: 0;
+        max-width: 100%;
+    }
+
+    .cv-actions {
+        display: none !important;
+    }
+
+    .cv-section {
+        page-break-inside: avoid;
+    }
+
+    .cv-exp-item {
+        page-break-inside: avoid;
+    }
+}
+
+/* ---------- Responsive (for on-screen viewing) ---------- */
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+
+    .cv-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .cv-header-right {
+        text-align: left;
+    }
+
+    .cv-header-right .contact-line {
+        justify-content: flex-start;
+    }
+
+    .cv-exp-header {
+        flex-direction: column;
+        gap: 0.1rem;
+    }
+
+    .cv-edu-header {
+        flex-direction: column;
+        gap: 0.1rem;
+    }
+
+    .cv-cert-grid {
+        grid-template-columns: 1fr;
+    }
+}

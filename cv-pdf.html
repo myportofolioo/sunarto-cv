@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name — CV</title>
+    <link rel="stylesheet" href="cv-pdf.css">
+</head>
+
+<body>
+
+    <!-- Action Buttons (hidden in print) -->
+    <div class="cv-actions">
+        <button class="cv-btn" onclick="window.history.back()">← Back</button>
+        <button class="cv-btn cv-btn-primary" onclick="window.print()">📄 Download PDF</button>
+    </div>
+
+    <!-- ========== Header ========== -->
+    <header class="cv-header">
+        <div class="cv-header-left">
+            <h1>Your Name</h1>
+            <p class="title">Network Engineer · Cloud Infrastructure</p>
+            <p class="summary">
+                Results-driven Network Engineer with 5+ years of experience in Cisco SD-WAN,
+                enterprise routing & switching, and cloud infrastructure. Proven track record
+                of delivering scalable network solutions for banking, telecom, and government sectors.
+            </p>
+        </div>
+        <div class="cv-header-right">
+            <div class="contact-line">
+                <span class="contact-icon">✉</span>
+                <span>yourname@email.com</span>
+            </div>
+            <div class="contact-line">
+                <span class="contact-icon">📞</span>
+                <span>+62 812 3456 789</span>
+            </div>
+            <div class="contact-line">
+                <span class="contact-icon">🔗</span>
+                <span>linkedin.com/in/yourname</span>
+            </div>
+            <div class="contact-line">
+                <span class="contact-icon">⌨</span>
+                <span>github.com/yourname</span>
+            </div>
+            <div class="contact-line">
+                <span class="contact-icon">📍</span>
+                <span>Jakarta, Indonesia</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== Experience ========== -->
+    <section class="cv-section">
+        <h2 class="cv-section-title">Professional Experience</h2>
+
+        <div class="cv-exp-item">
+            <div class="cv-exp-header">
+                <span class="cv-exp-role">Senior Network Engineer</span>
+                <span class="cv-exp-date">Jan 2023 — Present</span>
+            </div>
+            <p class="cv-exp-company">PT. Technology Solutions Indonesia</p>
+            <ul class="cv-exp-list">
+                <li>Design and implement Cisco SD-WAN solutions for enterprise clients across 50+ branch offices</li>
+                <li>Manage and optimize MPLS, VPN, and cloud connectivity infrastructure</li>
+                <li>Lead network automation initiatives using Python and Ansible, reducing manual configuration time by
+                    60%</li>
+                <li>Provide L3 technical support and conduct root cause analysis for critical network incidents</li>
+            </ul>
+        </div>
+
+        <div class="cv-exp-item">
+            <div class="cv-exp-header">
+                <span class="cv-exp-role">Network Engineer</span>
+                <span class="cv-exp-date">Mar 2021 — Dec 2022</span>
+            </div>
+            <p class="cv-exp-company">PT. Digital Network Nusantara</p>
+            <ul class="cv-exp-list">
+                <li>Deployed and maintained enterprise routing & switching infrastructure (Cisco, Juniper)</li>
+                <li>Implemented network monitoring solutions using PRTG and Zabbix</li>
+                <li>Configured and managed firewall policies on Palo Alto and Fortinet platforms</li>
+                <li>Collaborated with cross-functional teams on data center migration projects</li>
+            </ul>
+        </div>
+
+        <div class="cv-exp-item">
+            <div class="cv-exp-header">
+                <span class="cv-exp-role">Junior Network Engineer</span>
+                <span class="cv-exp-date">Jun 2019 — Feb 2021</span>
+            </div>
+            <p class="cv-exp-company">PT. Infrastruktur Mandiri</p>
+            <ul class="cv-exp-list">
+                <li>Assisted in configuration and troubleshooting of LAN/WAN networks</li>
+                <li>Performed daily health checks and network performance monitoring</li>
+                <li>Documented network topology and maintained IPAM records</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ========== Skills ========== -->
+    <section class="cv-section">
+        <h2 class="cv-section-title">Technical Skills</h2>
+
+        <div class="cv-skills-row">
+            <span class="cv-skills-label">Networking: </span>
+            <span class="cv-skills-value">Cisco SD-WAN (Viptela), OSPF, BGP, EIGRP, MPLS, VPN, VLAN, STP, HSRP, TCP/IP,
+                DNS, DHCP, QoS, Wireless (WLC)</span>
+        </div>
+        <div class="cv-skills-row">
+            <span class="cv-skills-label">Security: </span>
+            <span class="cv-skills-value">Palo Alto Firewall, Fortinet FortiGate, Cisco ISE, ACL, NAT, IPSec, GRE,
+                802.1X</span>
+        </div>
+        <div class="cv-skills-row">
+            <span class="cv-skills-label">Automation & Cloud: </span>
+            <span class="cv-skills-value">Python, Ansible, Terraform, Git/GitHub, REST API, Docker, AWS, Azure,
+                Linux</span>
+        </div>
+        <div class="cv-skills-row">
+            <span class="cv-skills-label">Monitoring & Tools: </span>
+            <span class="cv-skills-value">PRTG, Zabbix, Wireshark, SolarWinds, Grafana, ServiceNow</span>
+        </div>
+    </section>
+
+    <!-- ========== Education ========== -->
+    <section class="cv-section">
+        <h2 class="cv-section-title">Education</h2>
+
+        <div class="cv-edu-header">
+            <span class="cv-edu-degree">Bachelor of Informatics Engineering</span>
+            <span class="cv-edu-year">2015 — 2019</span>
+        </div>
+        <p class="cv-edu-school">Universitas Teknologi Indonesia</p>
+        <p class="cv-edu-detail">GPA: 3.65 / 4.00</p>
+    </section>
+
+    <!-- ========== Certifications ========== -->
+    <section class="cv-section">
+        <h2 class="cv-section-title">Certifications</h2>
+
+        <div class="cv-cert-grid">
+            <div class="cv-cert-item">
+                <span class="cv-cert-name">CCNP Enterprise</span>
+                <span class="cv-cert-org">Cisco · 2024</span>
+            </div>
+            <div class="cv-cert-item">
+                <span class="cv-cert-name">CCNA</span>
+                <span class="cv-cert-org">Cisco · 2022</span>
+            </div>
+            <div class="cv-cert-item">
+                <span class="cv-cert-name">Cisco SD-WAN Solutions</span>
+                <span class="cv-cert-org">Cisco · 2023</span>
+            </div>
+            <div class="cv-cert-item">
+                <span class="cv-cert-name">AWS Cloud Practitioner</span>
+                <span class="cv-cert-org">AWS · 2023</span>
+            </div>
+            <div class="cv-cert-item">
+                <span class="cv-cert-name">NSE 4 — FortiGate</span>
+                <span class="cv-cert-org">Fortinet · 2022</span>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
