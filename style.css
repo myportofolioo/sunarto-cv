@@ -214,6 +214,23 @@ img {
   width: 100%;
 }
 
+/* Language Switch */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.lang-switch a {
+  padding-bottom: 2px !important;
+}
+.lang-switch a.active {
+  color: var(--accent-light);
+  font-weight: 700;
+}
+
 /* Theme Toggle */
 .theme-toggle {
   background: var(--bg-card);

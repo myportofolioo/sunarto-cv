@@ -119,7 +119,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const handleDownload = () => {
     // Open the dedicated PDF version of the CV
-    window.open('cv-pdf.html', '_blank');
+    const lang = document.documentElement.lang;
+    const pdfUrl = lang === 'id' ? 'cv-pdf-id.html' : 'cv-pdf.html';
+    window.open(pdfUrl, '_blank');
   };
 
   if (downloadPdf) downloadPdf.addEventListener('click', handleDownload);
