@@ -113,17 +113,5 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // ---------- Download as PDF ----------
-  const downloadPdf = document.getElementById('downloadPdf');
-  const heroDownload = document.getElementById('heroDownload');
 
-  const handleDownload = () => {
-    // Open the dedicated PDF version of the CV
-    const lang = document.documentElement.lang;
-    const pdfUrl = lang === 'id' ? 'cv-pdf-id.html' : 'cv-pdf.html';
-    window.open(pdfUrl, '_blank');
-  };
-
-  if (downloadPdf) downloadPdf.addEventListener('click', handleDownload);
-  if (heroDownload) heroDownload.addEventListener('click', handleDownload);
 });
