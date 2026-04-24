@@ -30,7 +30,7 @@
 
   /* Spacing */
   --section-py: 5rem;
-  --container: 720px;
+  --container: 960px;
 
   /* Radius */
   --radius: 16px;
@@ -613,8 +613,8 @@ img {
 /* ---------- Certifications ---------- */
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1rem;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
 }
 
 .cert-card {
@@ -643,14 +643,44 @@ img {
 }
 
 .cert-info h3 {
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   font-weight: 600;
-  margin-bottom: 0.1rem;
+  margin-bottom: 0.25rem;
 }
 
 .cert-info p {
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+/* Project card bullet points */
+.cert-info ul {
+  list-style: none;
+  margin-top: 0.75rem;
+  padding-left: 0;
+}
+
+.cert-info ul li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.cert-info ul li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--accent-light);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.cert-info ul li:last-child {
+  margin-bottom: 0;
 }
 
 /* ---------- Contact ---------- */
