@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const html = document.documentElement;
 
   // Load saved theme
-  const savedTheme = localStorage.getItem('cv-theme') || 'dark';
+  const savedTheme = localStorage.getItem('cv-theme') || 'light';
   html.setAttribute('data-theme', savedTheme);
   themeToggle.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
 
